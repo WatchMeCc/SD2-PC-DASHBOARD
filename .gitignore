@@ -1,0 +1,46 @@
+# Private data and old workspaces
+Recovery/
+private/
+backups/
+*.bin
+!/firmware/SD2-PC-DASHBOARD.bin
+*.elf
+*.map
+*.dis
+*.partial
+*.log*
+*.csv
+*.zip
+*.7z
+*.tar*
+*.pem
+*.key
+*.pfx
+.env*
+PrivateNetwork.h
+settings.local.json
+secrets.*
+# Local tools, builds and archives
+.venv*/
+__pycache__/
+*.py[cod]
+.build/
+.tools/
+bin/
+obj/
+dist/
+release/
+PC-Release/
+*.exe
+*.dll
+*.pdb
+*.user
+*.ppm
+# Editors and OS
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+.idea/
+
+sample-metrics.json

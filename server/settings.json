@@ -1,0 +1,9 @@
+{
+  "ListenAddress": "0.0.0.0",
+  "Port": 5487,
+  "EnableHardwareSensors": true,
+  "EnableNetworkMetrics": false,
+  "DefaultInterface": "以太网",
+  "SampleIntervalMs": 1000,
+  "IdleIntervalMs": 5000
+}
