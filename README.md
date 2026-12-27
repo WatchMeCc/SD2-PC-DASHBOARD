@@ -6,9 +6,11 @@
 
 ![SD2 屏幕预览，使用模拟数据展示温度、频率、功耗、使用率和容量](docs/preview.png)
 
-> **暂时只支持 AMD 平台。** 当前支持范围为 AMD 处理器和 AMD Radeon 独立显卡。各型号能否读到功耗取决于传感器和驱动。
+> **处理器**目前仅支持 AMD。
 >
-> **运行 PC 服务端前，必须先安装 [PawnIO 官方签名版](https://pawnio.eu/)**，并装好 AMD 显卡驱动。服务端仅支持 Windows x64，需要管理员权限。macOS 可以刷写 SD2。
+> **独立显卡**支持 NVIDIA（N 卡）和 AMD Radeon（A 卡）。已有 NVIDIA 显卡实测可用。温度、频率、功耗等指标的可用性取决于显卡型号和驱动。
+>
+> **运行 PC 服务端前，必须先安装 [PawnIO 官方签名版](https://pawnio.eu/)**，并根据显卡品牌安装 NVIDIA 或 AMD 显卡驱动。服务端仅支持 Windows x64，需要管理员权限。macOS 可以刷写 SD2。
 
 ## 先核对 SD2 硬件
 
@@ -65,7 +67,7 @@
 | 找不到串口 | 检查 CH340 驱动、USB 数据线和串口占用。Windows 查看设备管理器中的「端口」，macOS 查看 `/dev/cu.*`。 |
 | 引导扇区不匹配 | 向导会停止写入。重新核对设备版本，保留原厂固件，勿绕过检查。 |
 | 屏幕一直显示 `--` | 检查 2.4 GHz 网络、密码、PC 地址与端口、来宾网络隔离和 Windows 防火墙。确认其他局域网设备能打开接口。 |
-| 有使用率但没有功耗 | 核对 PawnIO、AMD 驱动、管理员权限和 `EnableHardwareSensors`。查看 `%LOCALAPPDATA%\Sd2MetricsTray\app.log`。 |
+| 有使用率但没有功耗 | 核对 PawnIO、对应品牌的显卡驱动、管理员权限和 `EnableHardwareSensors`。查看 `%LOCALAPPDATA%\Sd2MetricsTray\app.log`。 |
 | 内存或显存条不准 | 检查刷写时填写的两项总容量。进度条上限为 100%。 |
 
 ## 服务端配置
